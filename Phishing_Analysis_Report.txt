@@ -1,0 +1,62 @@
+# AMAZON PHISHING EMAIL ANALYSIS
+
+## 1. Objective
+To identify phishing characteristics in a suspicious email sample and understand common email-based cyberattacks.
+
+## 2. Sample Email Details
+
+Sender: security@amazon-account-verify.example.invalid
+
+Subject: URGENT! Your Amazon Account Has Been Suspended
+
+Suspicious URL: http://amazon-account-verify.example.invalid/login
+
+## 3. Phishing Indicators Identified
+
+1. Suspicious Sender:
+The sender uses a domain that imitates Amazon's identity.
+
+2. Urgent Language:
+The word URGENT creates panic and encourages immediate action.
+
+3. Threatening Language:
+The email threatens permanent account suspension.
+
+4. Suspicious URL:
+The provided URL does not belong to Amazon's legitimate domain.
+
+5. Generic Greeting:
+The email starts with Dear Customer.
+
+6. Social Engineering:
+The email uses fear and urgency to manipulate the recipient.
+
+## 4. Email Header Analysis
+
+Email headers were examined using MXToolbox.
+
+The header analysis screenshot is included in the screenshots folder.
+
+Note: The header-analysis test used a separate test email and does not authenticate the fictional Amazon sample.
+
+## 5. URL Analysis
+
+VirusTotal was used to investigate a suspicious URL.
+
+The URL investigated was:
+http://allegrolokalnie.ofert89001.sbs
+
+The URL belongs to a separate investigation sample and is not part of the fictional Amazon email.
+
+## 6. Tools Used
+
+- Kali Linux
+- MXToolbox
+- VirusTotal
+- GitHub
+
+## 7. Conclusion
+
+This project demonstrates common phishing indicators, including suspicious sender domains, misleading URLs, urgent messages, and social engineering techniques.
+
+Users should verify email senders and avoid clicking suspicious links or sharing confidential information.
