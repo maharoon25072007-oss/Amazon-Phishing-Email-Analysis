@@ -1,0 +1,19 @@
+From: Amazon Security <security@amazon-account-verify.example.invalid>
+
+Subject: URGENT! Your Amazon Account Has Been Suspended
+
+Dear Customer,
+
+We detected unusual activity on your Amazon account.
+
+For security reasons, your account has been temporarily suspended.
+
+Please verify your account immediately using the link below:
+
+http://amazon-account-verify.example.invalid/login
+
+Failure to verify your account within 24 hours may result in permanent account suspension.
+
+Thank you,
+
+Amazon Security Team
